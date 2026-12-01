@@ -4,8 +4,8 @@
 
 Repository: https://github.com/fluyeporlaweb/prospectforge
 License: MIT (https://github.com/fluyeporlaweb/prospectforge/blob/main/LICENSE)
-Sponsor: https://fluyeporlaweb.com/patrocina?src=github
-Email: colab@fluyeporlaweb.com
+Sponsor: https://fluyeporlaweb.com/?src=github#colaboraciones
+Email: fluyeporlaweb@gmail.com
 
 ## What this is
 

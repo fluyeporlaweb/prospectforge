@@ -269,7 +269,7 @@ We review unusual websites, GitHub repos and web apps in short videos. The write
 
 ## Sponsor
 
-prospectforge is free and open source. To sponsor the project or start a collaboration, write to [colab@fluyeporlaweb.com](mailto:colab@fluyeporlaweb.com) or visit [fluyeporlaweb.com/patrocina](https://fluyeporlaweb.com/patrocina?src=github).
+prospectforge is free and open source. To sponsor the project or start a collaboration, write to [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) or visit [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones).
 
 ## More from fluyeporlaweb
 
@@ -290,4 +290,4 @@ MIT. See [LICENSE](LICENSE).
 - Website: [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github)
 - X: [@fluyeporlaweb](https://x.com/fluyeporlaweb)
 - Telegram: [t.me/fluyeporlaweb](https://t.me/fluyeporlaweb)
-- Email: [colab@fluyeporlaweb.com](mailto:colab@fluyeporlaweb.com)
+- Email: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com)
