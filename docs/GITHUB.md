@@ -44,4 +44,4 @@ Upload `assets/banner.png` (1280x640) as the repository social preview image.
 
 ## Sponsor
 
-Collaborations and sponsorships: https://fluyeporlaweb.com/patrocina or colab@fluyeporlaweb.com. Do not publish prices in this repository.
+Collaborations and sponsorships: https://fluyeporlaweb.com/#colaboraciones or fluyeporlaweb@gmail.com. Do not publish prices in this repository.
