@@ -275,7 +275,10 @@ prospectforge is free and open source. To sponsor the project or start a collabo
 
 - [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack) — curated web design resources, in English and Spanish.
 - [ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools) — curated directory of open-source tools for AI agents.
+- [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) — curated useful free websites that run in the browser (in Spanish).
 - Website: [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github)
+
+fluyeporlaweb builds open-source marketing tools, AEO and organic distribution for AI brands and tools. Collaborations: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).
 
 ## Contributing
 
